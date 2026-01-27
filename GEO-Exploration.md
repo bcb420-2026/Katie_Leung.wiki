@@ -29,16 +29,17 @@ Platforms are different ways of measuring gene activity (ex. Illumina sequencing
 Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient samples
 
 `sql <- paste(
-  "SELECT DISTINCT gse.title, gse.gse, gpl.title",
-  "FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse",
-  "JOIN gpl ON gse_gpl.gpl = gpl.gpl",
-  "WHERE gpl.technology = 'high-throughput sequencing'"
-)
-rs <- dbGetQuery(con, sql)
+  "SELECT DISTINCT gse.title, gse.gse, gpl.title",  
+  "FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse",  
+  "JOIN gpl ON gse_gpl.gpl = gpl.gpl",  
+  "WHERE gpl.technology = 'high-throughput sequencing'"  
+). 
+rs <- dbGetQuery(con, sql). 
 dim(rs)`
 * **sql <-** builds a query
 * **"SELECT DISTINCT gse.title, gse.gse, gpl.title"** retrieves unique experiment names, experiment IDs and platform names
-* **"FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse"** JOIN connects tables, ON matches rows with the same experiment ID 
-* **"JOIN gpl ON gse_gpl.gpl = gpl.gpl"**
+* **"FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse"** JOIN connects table containing experiment information (gse) to table linking experiment to platform (gse_gpl), ON matches rows with the same experiment ID 
+* **"JOIN gpl ON gse_gpl.gpl = gpl.gpl"** connect linking table to platform table 
+* **
 
 # Exercises: 
