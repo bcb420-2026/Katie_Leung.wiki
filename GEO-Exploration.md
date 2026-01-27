@@ -6,6 +6,13 @@
 `bookdown::render_book(".")`
 3. html in docs/index.html -> View in Web Browser
 
+# GEO data types
+
+* **GSE**: experiment information
+* **GSM**: sample information 
+* **GPM**: platform information (multiple GSMs can be linked to one GPM)
+* **GDM**: dataset information; samples processed in the same way on the same platform
+
 # GEOmetadb
 
 `GEOmetadb` provides a SQLite mirror of GEO metadata that you can query from R.
@@ -19,5 +26,19 @@ Platforms are different ways of measuring gene activity (ex. Illumina sequencing
 
 # Finding datasets of interest
 
+Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient samples
+
+`sql <- paste(
+  "SELECT DISTINCT gse.title, gse.gse, gpl.title",
+  "FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse",
+  "JOIN gpl ON gse_gpl.gpl = gpl.gpl",
+  "WHERE gpl.technology = 'high-throughput sequencing'"
+)
+rs <- dbGetQuery(con, sql)
+dim(rs)`
+* **sql <-** builds a query
+* **"SELECT DISTINCT gse.title, gse.gse, gpl.title"** retrieves unique experiment names, experiment IDs and platform names
+* **"FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse"** JOIN connects tables, ON matches rows with the same experiment ID 
+* **"JOIN gpl ON gse_gpl.gpl = gpl.gpl"**
 
 # Exercises: 
