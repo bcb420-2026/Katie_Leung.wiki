@@ -16,7 +16,7 @@
 # GEOmetadb
 
 "GEOmetadb` provides a SQLite mirror of GEO metadata that you can query from R.
-It mirrors GEO as-is (no curation). Download the current SQLite file once and reuse it."
+It mirrors GEO as-is (no curation). Download the current SQLite file once and reuse it."  
 Translation: We can use GEOmetadb as a "catalogue" of data from the Gene Expression Omnibus. It is an exact copy and we only need to download it once (and then reuse it). 
 
 # Exploring platforms 
