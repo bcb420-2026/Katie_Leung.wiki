@@ -3,9 +3,9 @@ Issue using command line:
 >             -v "$(pwd)":/home/rstudio/projects \
 >             -p 8787:8787 \
 >             risserlin/bcb420-base-image:winter2026-arm64
-Cannot connect to the Docker daemon at unix:///Users/katherineleung/.docker/run/docker.sock. Is the docker daemon running?`
 
 In the app:
+
 <img width="610" height="379" alt="Capture d’écran 2026-02-03 à 13 57 12" src="https://github.com/user-attachments/assets/2898b28b-e23d-4cea-8d1d-6a12c8d97972" />
 
 
