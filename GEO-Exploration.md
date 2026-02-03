@@ -54,4 +54,9 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
 * Somehow deleted GEOmetadb.sqlite file while trying to push to Github, had to re-download
 * Understanding the commands (R is running a SQL query; not familiar with syntax)
 
-# Exercises: 
+# Conclusions: 
+* Understanding sql syntax is important
+* Using GEOmetadb is helpful for complex searches
+
+Expected time: 1-2hrs
+Actual time: ~3hrs (spent a lot of time understanding the examples)
