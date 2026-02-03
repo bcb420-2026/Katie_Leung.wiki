@@ -3,7 +3,7 @@
 1. Install bookdown: 
 `install.packages("bookdown")`
 2. Go into using_geometadb directory, then build book: 
-`bookdown::render_book(".")`
+`bookdown::render_book(".")` or knit index.Rmd
 3. html in docs/index.html -> View in Web Browser
 
 # GEO data types
