@@ -34,10 +34,9 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
   "JOIN gpl ON gse_gpl.gpl = gpl.gpl",
   "WHERE gpl.technology = 'high-throughput sequencing'"
 )
-
 rs <- dbGetQuery(con, sql)
-
 dim(rs)`
+
 * **sql <-** builds a query
 * **"SELECT DISTINCT gse.title, gse.gse, gpl.title"** retrieves unique experiment names, experiment IDs and platform names
 * **"FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse"** JOIN connects table containing experiment information (gse) to table linking experiment to platform (gse_gpl), ON matches rows with the same experiment ID 
