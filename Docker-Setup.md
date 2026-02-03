@@ -6,7 +6,8 @@ Issue using command line:
 Cannot connect to the Docker daemon at unix:///Users/katherineleung/.docker/run/docker.sock. Is the docker daemon running?`
 
 In the app:
-![alt](url)
+<img width="610" height="379" alt="Capture d’écran 2026-02-03 à 13 57 12" src="https://github.com/user-attachments/assets/2898b28b-e23d-4cea-8d1d-6a12c8d97972" />
+
 
 Once the image has been run, individual containers will show up under the "Containers" tab on the left. 
 
