@@ -58,5 +58,5 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
 * Understanding sql syntax is important
 * Using GEOmetadb is helpful for complex searches
 
-Expected time: 1-2hrs
+Expected time: 1-2hrs. 
 Actual time: ~3hrs (spent a lot of time understanding the examples)
