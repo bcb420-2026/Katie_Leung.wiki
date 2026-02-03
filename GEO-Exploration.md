@@ -45,5 +45,6 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
 
 ## Challenges
 * Somehow deleted GEOmetadb.sqlite file while trying to push to Github, had to re-download
+* Understanding the commands (like the above sql command) 
 
 # Exercises: 
