@@ -12,6 +12,10 @@ In the app:
 
 Once the image has been run, individual containers will show up under the "Containers" tab on the left. 
 
+In browser search "localhost:8787", the rstudio interface will appear. 
+* username: rstudio
+* password: changeit
+
 ## Notes on using command line Github: 
 * must `git init` before doing anything
 * to save/push changes: `git commit -m "Descriptive commit message"`
