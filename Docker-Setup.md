@@ -1,4 +1,5 @@
 Issue using command line: 
+
 `BCB420 katherineleung$ docker run -e PASSWORD=changeit \
 >             -v "$(pwd)":/home/rstudio/projects \
 >             -p 8787:8787 \
