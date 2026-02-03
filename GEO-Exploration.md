@@ -44,4 +44,7 @@ dim(rs)`
 * **"JOIN gpl ON gse_gpl.gpl = gpl.gpl"** connect linking table to platform table 
 * **
 
+## Challenges
+* Somehow deleted GEOmetadb.sqlite file while trying to push to Github, had to re-download
+
 # Exercises: 
