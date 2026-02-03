@@ -41,7 +41,14 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
 * **"SELECT DISTINCT gse.title, gse.gse, gpl.title"** retrieves unique experiment names, experiment IDs and platform names
 * **"FROM gse JOIN gse_gpl ON gse_gpl.gse = gse.gse"** JOIN connects table containing experiment information (gse) to table linking experiment to platform (gse_gpl), ON matches rows with the same experiment ID 
 * **"JOIN gpl ON gse_gpl.gpl = gpl.gpl"** connect linking table to platform table 
-* **
+* type of technology is high-throughput sequencing 
+* dim(rs)
+> dim(): Returns the dimensions of the result set rs
+> Output format: [1] number_of_rows number_of_columns
+* Can add organism/recency filters: 
+> "WHERE gse.submission_date > '2022-01-01' AND",
+  "gse.title LIKE '%ovarian%' AND",
+  "gpl.organism LIKE '%Homo sapiens%' AND",
 
 ## Challenges
 * Somehow deleted GEOmetadb.sqlite file while trying to push to Github, had to re-download
