@@ -34,7 +34,9 @@ Looking for: RNA-seq data, from humans, recent (last ~3 years), sufficient sampl
   "JOIN gpl ON gse_gpl.gpl = gpl.gpl",
   "WHERE gpl.technology = 'high-throughput sequencing'"
 ) `
+
 `rs <- dbGetQuery(con, sql).`
+
 `dim(rs)`
 
 * **sql <-** builds a query
