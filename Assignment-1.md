@@ -9,7 +9,9 @@ The following criteria, suggested in lecture, was used to select my dataset:
 * RNA seq data - Yes
 * Human reads - Yes
 * Contains at least 2 classes/conditions to enable differential expression calculation - Yes: diseased vs healthy
-* Mapped to unique human gene identifiers - Yes
+* Mapped to unique human gene identifiers - Yes   
+
+I read the paper and appreciated its brevity and straightforwardness. The topic interests me, though I hadn't heard of Idiopathic pulmonary fibrosis (IPF) before.
 
 ### Sql query: 
 ```
