@@ -29,3 +29,31 @@ sql <- paste(
 
 I notably played around with the line: `gse.title LIKE '%tissue%'` to look at different tissues (I didn't have a specific disease in mind). <br>
 Another dataset I considered was [GSE204663](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE204663), but it was unclear if there was a control group.
+
+# Reading in the data
+Used 
+Had an issue with the format of the output (all sample IDs and expression values were concatenated: "X.ALF001.ALF004C.ALF004D.ALF007A...", dim = 15065 0), so had to change separator: 
+```{r}
+# Read with different separator
+expr_data <- read.delim(files[1], sep = ",", header = TRUE)
+```
+Was reading it in incorrectly:   
+`expr_data <- read.csv(files[2], header = TRUE, row.names = 1)`
+# Assessing the data
+The supplementary data includes the expression metrics.
+Can't make a box plot because of NAs: 
+```
+na_count <- sum(is.na(expr_matrix))
+cat("Number of NAs:", na_count, "\n")
+Number of NAs: 15065 
+```
+Turns out I read in the file incorrectly, changed it to as.numeric (see above).
+
+* files[2] contains raw counts (what we want), while files[1] contains raw counts (RPKM) 
+* The expression set (eset) has to be loaded separately and contains information about the conditions (e.g. diseased vs healthy donors)
+* Decided to make a graph of library size, not sure what other metrics to include other than number of genes/samples
+
+# Mapping Ensembl IDs to HGNC symbols 
+Why map? Better for readability and downstream research/tools. 
+
+* Found that 14 genes were missing gene symbols
