@@ -56,4 +56,16 @@ Turns out I read in the file incorrectly, changed it to as.numeric (see above).
 # Mapping Ensembl IDs to HGNC symbols 
 Why map? Better for readability and downstream research/tools. 
 
-* Found that 14 genes were missing gene symbols
+* Found that 39 samples had HGNC symbols that were empty strings with `sum(id_conversion$hgnc_symbol == "")`
+* Found that 14 genes were missing gene symbols (HGNC = NA) 
+* Replaced both cases with the Ensembl ID, kept all as they could still be biologically relevant 
+* Set HUGO gene names as row names 
+
+Checked for duplicates after resolving^ issue: None found
+```
+# Check for duplicates (before it was showing 38 for the 39 empty string "" HGNC symbols)
+dup_symbols <- duplicated(expr_annot$hgnc_symbol)
+cat("Duplicate gene symbols:", sum(dup_symbols))
+```
+
+# Normalization
