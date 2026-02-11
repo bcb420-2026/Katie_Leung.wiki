@@ -7,4 +7,5 @@ Actual time:
 * Deseq2
 All can be used with RNA seq data. 
 
-Data must first be filtered (see [Normalization](https://www.example.com)) 
+Data must first be filtered (see [Normalization](https://github.com/bcb420-2026/Katie_Leung/wiki/Normalization)). 
+
