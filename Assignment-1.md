@@ -69,3 +69,13 @@ cat("Duplicate gene symbols:", sum(dup_symbols))
 ```
 
 # Normalization
+Made a boxplot and a density plot to visualize data distribution before normalizing. 
+* used edgeR to calculate CPM
+`pivot_longer(-gene, names_to = "sample", values_to = "value")` changes the data format so that each sample is its own row (instead of the outer column/row being legend and values being in the middle, it goes gene : sample : value in one row) 
+
+`design <- model.matrix(~ 0 + group)`
+* ~ means "modelled by"
+* 0 establishes the baseline (without, a random sample would be the baseline to which the others are compared) 
+* group is a predetermined factor (can take 1 of 2 values): `group <- factor(pheno$characteristics_ch1.7)`
+
+I decided to normalize using TMM. 
