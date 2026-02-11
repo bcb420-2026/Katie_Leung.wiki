@@ -7,8 +7,8 @@ Time taken: 1hr
 Before choosing a normalization method, we inspect the data distribution using a boxplot and density plot. 
 
 Methods of normalizing: 
-* Divide by total counts to account for sequencing depth (CPM, TPM, FPKM/RPKM all normalize based on library size) 
-Trimmed Mean of M-values (TMM; edgeR): sample based, based off of the idea that most genes aren't differentially expressed
+* Divide by total counts to account for sequencing depth (CPM, TPM, FPKM/RPKM all normalize based on library size)     
+Trimmed Mean of M-values (TMM; edgeR): sample based, based off of the idea that most genes aren't differentially expressed    
 Relative Log Expression (RLE; DESeq2): adjusts median to be similar in all samples
 * Quantile normalization - useful for microarrays
 * Common methods for RNA seq data: TMM (edgeR) and RLE / size factors (DESeq2)
