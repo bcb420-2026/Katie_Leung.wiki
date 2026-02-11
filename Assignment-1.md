@@ -78,7 +78,13 @@ Made a boxplot and a density plot to visualize data distribution before normaliz
 * 0 establishes the baseline (without, a random sample would be the baseline to which the others are compared) 
 * group is a predetermined factor (can take 1 of 2 values): `group <- factor(pheno$characteristics_ch1.7)`
 
-### Challenges: 
-* It is difficult to visualize all 139 samples at once, the labels often overlap (removed them entirely from boxplots) 
+### Plots to create
+* boxplot and density plots before/after counts per million, filtering out lowly expressed genes, using a design matrix and TMM normalization
+* It is difficult to visualize all 139 samples at once, the labels often overlap (removed labels and ticks from the bottom of the boxplot) 
 
-I decided to normalize using TMM. 
+# Differential expression analysis
+
+
+# Miscellaneous
+* Using .bib files: edit in TextEdit, to change citation key (what is typed in Rmd) edit: `@article{**CITATION KEY**,`
+
