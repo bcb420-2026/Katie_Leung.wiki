@@ -15,4 +15,7 @@ Relative Log Expression (RLE; DESeq2): adjusts median to be similar in all sampl
 
 
 ### Conclusion
-TPM is the preferred method as it normalizes for gene length and library size. 
+Key takeaways: 
+* Visualize distributions before and after normalization
+Use TMM for RNA-seq normalization (assignment 1)  
+Using a design matrix is important for separating conditions
