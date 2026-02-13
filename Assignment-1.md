@@ -83,7 +83,9 @@ Made a boxplot and a density plot to visualize data distribution before normaliz
 * It is difficult to visualize all 139 samples at once, the labels often overlap (removed labels and ticks from the bottom of the boxplot) 
 
 # Differential expression analysis
-
+* Tried using edgeR since TMM was already performed
+* Since multiple samples came from the same individuals, variance was overestimated 
+* Used limma-voom to account for this
 
 # Miscellaneous
 * Using .bib files: edit in TextEdit, to change citation key (what is typed in Rmd) edit: `@article{**CITATION KEY**,`
