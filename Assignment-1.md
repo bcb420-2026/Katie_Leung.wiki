@@ -90,5 +90,6 @@ Made a boxplot and a density plot to visualize data distribution before normaliz
 # Miscellaneous
 * Using .bib files: edit in TextEdit, to change citation key (what is typed in Rmd) edit: `@article{**CITATION KEY**,`
 * Linking to sections of the report example: `[Test conditions](#obtaining-and-assessing-the-data)` (all lowercase, - instead of spaces)
+* For future analysis: should look into separating apical and base samples (based on article) 
 
 
