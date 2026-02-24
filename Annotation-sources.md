@@ -1,3 +1,6 @@
+Estimated time: 1.5h Actual time: 
+
+### Chosen dataset: InterPro
 1. What sort of data is it? What sort of information does it offer us?
 2. When and where was it published? Was it published?
 3. Is this annotation set updated regularly or is it a static source?
