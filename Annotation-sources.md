@@ -15,6 +15,6 @@ The Pfam protein families database: embracing AI/ML.
 3. Is this annotation set updated regularly or is it a static source?
 * It is updated every 8 weeks
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-* * [How to download InterPro data](https://interpro-documentation.readthedocs.io/en/latest/download.html#bulk-download)
+* [How to download InterPro data](https://interpro-documentation.readthedocs.io/en/latest/download.html#bulk-download)
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 6. What identifiers are associated with these annotations?
