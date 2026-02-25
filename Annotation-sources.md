@@ -1,4 +1,4 @@
-Estimated time: 1h | Actual time: 
+Estimated time: 1h | Actual time: 45 mins
 
 ### Chosen dataset: [InterPro](https://www.ebi.ac.uk/interpro/)
 1. What sort of data is it? What sort of information does it offer us?
