@@ -17,4 +17,5 @@ The Pfam protein families database: embracing AI/ML.
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 * [How to download InterPro data](https://interpro-documentation.readthedocs.io/en/latest/download.html#bulk-download)
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+* Data is output in TSV, XML, JSON, GFF3, and HTML format
 6. What identifiers are associated with these annotations?
