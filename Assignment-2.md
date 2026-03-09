@@ -2,8 +2,12 @@
 Perform perform thresholded and non-thresholded pathway analysis from the ranked data from Assignment 1. 
 
 ##  Thresholded over-representation analysis
+Thresholded over-representation analysis looks at a thresholded list of genes with a p-value less than a given threshold (p<0.05).
 ###  Which method did you choose and why?
+I chose to use g:Profiler as I am the most familiar with it and it uses several comprehensive pathway databases ([Gene Ontology](http://geneontology.org/), [Reactome](https://reactome.org/), [WikiPathways](https://www.wikipathways.org/)).
+It performs a gene-set enrichment analysis using a hypergeometric test (Fisher’s exact test), and tests whether a given gene list is statistically over-represented in known biological pathways/gene sets (from the databases). 
 
-### What annotation data did you use and why? What version of the annotation are you using?
-### How many genesets were returned with what thresholds?
-### Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
+The web version of g:Profiler does not include minimum intersection, but I find it is much simpler to use. 
+
+## Non-thresholded over-representation analysis
+Takes a ranked gene list and looks at genes that are ranked surprisingly high or low.
