@@ -13,6 +13,7 @@ It performs a gene-set enrichment analysis using a hypergeometric test (Fisherâ€
 * It is important to record the version number of g:Profiler 
 * Did not use electronic GO annotations as they can be less accurate (not checked by humans) 
 * Noticed that different minimum set sizes were suggested for the different gene lists...
+* Terms can be hard to interpret (link to disease (if any) is not always clear; ex. cellular respiration... is related to everything) 
 
 ## Non-thresholded over-representation analysis
 Takes a ranked gene list and looks at genes that are ranked surprisingly high or low.    
@@ -23,4 +24,6 @@ The rank file is generated with the following formula: `(-log10(pvalue) * sign(l
 The .gmt file is downloaded from the Bader Lab website using a regex to retrieve it. 
 
 Downloaded the GSEA app for Mac.
+* Had some difficulties retrieving the gmt file due to the regex 
+* Had to de-duplicate pathways that appeared twice (case issue (upper and lowercase of the same terms were included))
 
