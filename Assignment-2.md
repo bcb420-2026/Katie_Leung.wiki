@@ -9,6 +9,18 @@ It performs a gene-set enrichment analysis using a hypergeometric test (Fisherâ€
 
 * The web version of g:Profiler does not include minimum intersection, but I find it is much simpler to use. 
 * When term/gene set size is not restricted the terms with the smallest p value (most significance) tend to be very broad (most/a lot of genes will overlap) 
+* Over/under expressed gene lists on their own result in more hits as the positive and negative signals involved in the same pathways do not cancel out. 
+* It is important to record the version number of g:Profiler 
+* Did not use electronic GO annotations as they can be less accurate (not checked by humans) 
+* Noticed that different minimum set sizes were suggested for the different gene lists...
 
 ## Non-thresholded over-representation analysis
-Takes a ranked gene list and looks at genes that are ranked surprisingly high or low.
+Takes a ranked gene list and looks at genes that are ranked surprisingly high or low.    
+Required files: 
+1. rank file (.rnk)
+2. pathway definition file (.gmt).
+The rank file is generated with the following formula: `(-log10(pvalue) * sign(logFC))` where sign represents whether fold change is positive (gene is more highly expressed in diseased tissue) or negative (gene is more highly expressed in normal tissue).     
+The .gmt file is downloaded from the Bader Lab website using a regex to retrieve it. 
+
+Downloaded the GSEA app for Mac.
+
