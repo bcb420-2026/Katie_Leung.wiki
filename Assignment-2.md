@@ -23,7 +23,8 @@ Required files:
 The rank file is generated with the following formula: `(-log10(pvalue) * sign(logFC))` where sign represents whether fold change is positive (gene is more highly expressed in diseased tissue) or negative (gene is more highly expressed in normal tissue).         
 The .gmt file is downloaded from the Bader Lab website using a regex to retrieve it. 
 
-Downloaded the GSEA app for Mac.
+Downloaded the GSEA app for Mac. 
+* GSEA is one of the most popular gene enrichment analysis methods; uses modified Kolmogorov-Smirnov statistic
 * Had some difficulties retrieving the gmt file due to the regex 
 * Had to de-duplicate pathways that appeared twice (case issue (upper and lowercase of the same terms were included))
 
