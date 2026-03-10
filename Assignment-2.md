@@ -20,7 +20,7 @@ Takes a ranked gene list and looks at genes that are ranked surprisingly high or
 Required files: 
 1. rank file (.rnk)
 2. pathway definition file (.gmt).
-The rank file is generated with the following formula: `(-log10(pvalue) * sign(logFC))` where sign represents whether fold change is positive (gene is more highly expressed in diseased tissue) or negative (gene is more highly expressed in normal tissue).     
+The rank file is generated with the following formula: `(-log10(pvalue) * sign(logFC))` where sign represents whether fold change is positive (gene is more highly expressed in diseased tissue) or negative (gene is more highly expressed in normal tissue).         
 The .gmt file is downloaded from the Bader Lab website using a regex to retrieve it. 
 
 Downloaded the GSEA app for Mac.
