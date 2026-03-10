@@ -1,1 +1,1 @@
-I decided to run GSEA 
+GSEA is a non-thresholded over-representation analysis, since it does not use an "arbitrary" threshold such as p<0.05.  
