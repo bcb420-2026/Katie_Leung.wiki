@@ -9,6 +9,7 @@ It performs a gene-set enrichment analysis using a hypergeometric test (Fisherâ€
 
 Input is a list of genes. Example code to filter and create the list:    
 ```
+# Up-regulated gene list
 up_reg_genes <- results %>%
   filter(adj.P.Val < 0.05 & logFC > 0) %>%
   pull(`HGNC symbol`)
