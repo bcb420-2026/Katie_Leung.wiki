@@ -7,6 +7,15 @@ Thresholded over-representation analysis looks at a thresholded list of genes wi
 I chose to use g:Profiler as I am the most familiar with it and it uses several comprehensive pathway databases ([Gene Ontology](http://geneontology.org/), [Reactome](https://reactome.org/), [WikiPathways](https://www.wikipathways.org/)).
 It performs a gene-set enrichment analysis using a hypergeometric test (Fisher’s exact test), and tests whether a given gene list is statistically over-represented in known biological pathways/gene sets (from the databases). 
 
+Input is a list of genes. Example code to filter and create the list:    
+```
+up_reg_genes <- results %>%
+  filter(adj.P.Val < 0.05 & logFC > 0) %>%
+  pull(`HGNC symbol`)
+
+write.table(up_reg_genes, file = "A2_data/up_reg_genes.txt", row.names = FALSE, col.names = FALSE, quote = FALSE)
+```
+
 * The web version of g:Profiler does not include minimum intersection, but I find it is much simpler to use. 
 * Followed bioinformatics.ca tutorial 
 * When term/gene set size is not restricted the terms with the smallest p value (most significance) tend to be very broad (most/a lot of genes will overlap) 
