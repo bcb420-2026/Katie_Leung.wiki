@@ -19,3 +19,8 @@ The Pfam protein families database: embracing AI/ML.
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 * Data is output in TSV, XML, JSON, GFF3, and HTML format
 6. What identifiers are associated with these annotations?
+* InterPro Accession numbers
+* GO terms
+* Identifiers from member databases
+* EC numbers
+* PDB codes
