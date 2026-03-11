@@ -42,7 +42,9 @@ Necessary files:
 * Expression (file containing the RNAseq data for all samples and all genes) is the norm_cpm matrix created in assignment 1 (optional)
 
 It was difficult to tell how much I should be strict/lenient with thresholds. The final values I went with (q-value of 0, edges < 0.5) were based on visual noise.      
-Two nodes were not included in clusters; ciliopathies and EMT - both important/relevant to IPF, so I kept them 
+Two nodes were not included in clusters; ciliopathies and EMT - both important/relevant to IPF, so I kept them. 
 
 ## Miscellaneous
 * Only put `{r, message=FALSE}` to prevent any messages being shown after knitting (including echo (or warning?) = FALSE) gets rid of option to hide/show code)
+* Had to go into settings to allow AutoAnnnotate to be downloaded
+* Also had to install app from file rather than use the App Store
