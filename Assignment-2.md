@@ -8,6 +8,7 @@ I chose to use g:Profiler as I am the most familiar with it and it uses several 
 It performs a gene-set enrichment analysis using a hypergeometric test (Fisher’s exact test), and tests whether a given gene list is statistically over-represented in known biological pathways/gene sets (from the databases). 
 
 * The web version of g:Profiler does not include minimum intersection, but I find it is much simpler to use. 
+* Followed bioinformatics.ca tutorial 
 * When term/gene set size is not restricted the terms with the smallest p value (most significance) tend to be very broad (most/a lot of genes will overlap) 
 * Over/under expressed gene lists on their own result in more hits as the positive and negative signals involved in the same pathways do not cancel out. 
 * It is important to record the version number of g:Profiler 
@@ -24,7 +25,18 @@ The rank file is generated with the following formula: `(-log10(pvalue) * sign(l
 The .gmt file is downloaded from the Bader Lab website using a regex to retrieve it. 
 
 Downloaded the GSEA app for Mac. 
+* Followed bioinformatics.ca tutorial 
 * GSEA is one of the most popular gene enrichment analysis methods; uses modified Kolmogorov-Smirnov statistic
 * Had some difficulties retrieving the gmt file due to the regex 
 * Had to de-duplicate pathways that appeared twice (case issue (upper and lowercase of the same terms were included))
 
+## Visualization with EnrichmentMap
+Necessary files: 
+* Enrichments Pos: gsea_report_for_na_pos_**********.tsv
+* Enrichments Neg: gsea_report_for_na_neg_**********.tsv
+* The GMT file from the GSEA input
+* Rank file from GSEA
+* Expression (file containing the RNAseq data for all samples and all genes) is the norm_cpm matrix created in assignment 1 (optional)
+
+## Miscellaneous
+* Only put `{r, message=FALSE}` to prevent any messages being shown after knitting (including echo (or warning?) = FALSE) gets rid of option to hide/show code)
