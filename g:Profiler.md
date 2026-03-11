@@ -12,7 +12,7 @@ g:Profiler performs a gene-set enrichment analysis using a hypergeometric test (
 * Look at overview and detailed results tabs
 * Adjust term size to include gene sets of size 3-250 (too small and paths aren't well characterized, too large, and the gene set is too broad to have meaningful overlap) 
 
-## Exercises: 
+## Exercises: 
 1. What is the top term returned in each data source?
 * GO:BP: mesenchyme development
 * Reactome: PI3K/AKT Signaling in Cancer
