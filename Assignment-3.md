@@ -10,4 +10,5 @@
 * I found that including all of the ORA output was very visually dense, so I summarized it into bullet points/tables. 
 * Enrichment map slide: summarize how this helps us understand the disease 
 * Took notes on peers' presentations for inspiration (what the most important parts of the analysis are, best explanations for picking certain tools, etc.) 
+* Refined speaker's notes to highlight terms I frequently forgot to include
 * Practiced my presentation with classmate :) 
