@@ -1,5 +1,5 @@
 ### Challenge: 
-* 5-7 minutes is really short!!       
+* 5-7 minutes is really short (!!), especially to summarize a semester of work 
 ### Solution: 
 * Cut down on section explaining assignment 1; we all know what normalization is, focus on rationale, numbers (how many genes passed, etc) and key figures (volcano plot and heatmap?) 
 * Focus on assignment 2; differences between thresholded/non thresholded, what literature backs up the differentially expressed genes I saw
